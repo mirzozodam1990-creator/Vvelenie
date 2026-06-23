@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+}
+
+.box{
+    width: 90%;
+    height: 800px;
+    background: linear-gradient(to top left, rgba(255, 0, 0, 0.802), yellow), url(i.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: auto;
+    margin-top: 50px;
+    box-shadow: 0px 0px 30px grey;
+}
+
+.box:hover{
+    background:linear-gradient(to bottom ,rgba(252, 230, 122, 0.494),rgba(128, 128, 128, 0)),url("./8-2-nature-free-download-png.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
