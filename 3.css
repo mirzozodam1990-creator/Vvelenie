@@ -6,15 +6,16 @@
     display: flex;
     background-color: grey;
     margin-top: 300px;
+    align-items: center;
+    position: relative;
 }
 
 .item1{
     width: 400px;
     height: 400px;
     background-color: red;
-    position: relative;
-    left: 100px;
-    top: 100px;
+    position: absolute;
+    top: 40px;
 }
 .item2{
     width: 400px;
@@ -26,3 +27,4 @@
     height: 400px;
     background-color: blue;
 }
+
